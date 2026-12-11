@@ -1,18 +1,5 @@
 [
   {
-    "time": "2026-12-03T00:20:03",
-    "temp": 21.3,
-    "humidity": 49.78,
-    "ambientPressure": 984.4,
-    "gas": 301156,
-    "temp2": 21.1,
-    "humidity2": 49.26,
-    "igPressure": 1.734e-08,
-    "magX": -36.212,
-    "magY": -47.907,
-    "magZ": -56.168
-  },
-  {
     "time": "2026-12-03T00:30:03",
     "temp": 21.3,
     "humidity": 49.98,
@@ -14974,5 +14961,18 @@
     "magX": -35.54,
     "magY": -48.921,
     "magZ": -56.275
+  },
+  {
+    "time": "2026-12-11T00:30:03",
+    "temp": 20.9,
+    "humidity": 45.21,
+    "ambientPressure": 992.7,
+    "gas": 247888,
+    "temp2": 20.8,
+    "humidity2": 44.31,
+    "igPressure": 1.871e-08,
+    "magX": -35.566,
+    "magY": -48.915,
+    "magZ": -56.277
   }
 ]
